@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Viga.Core")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7cb2da37b9eb088d89a343d57f67cf7d28441ef9")]
 [assembly: System.Reflection.AssemblyProductAttribute("Viga.Core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Viga.Core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
