@@ -1,0 +1,11 @@
+/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.Core/bin/Debug/net8.0/Viga.Core.deps.json
+/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.Core/bin/Debug/net8.0/Viga.Core.dll
+/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.Core/bin/Debug/net8.0/Viga.Core.pdb
+/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.Core/obj/Debug/net8.0/Viga.Core.GeneratedMSBuildEditorConfig.editorconfig
+/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.Core/obj/Debug/net8.0/Viga.Core.AssemblyInfoInputs.cache
+/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.Core/obj/Debug/net8.0/Viga.Core.AssemblyInfo.cs
+/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.Core/obj/Debug/net8.0/Viga.Core.csproj.CoreCompileInputs.cache
+/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.Core/obj/Debug/net8.0/Viga.Core.dll
+/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.Core/obj/Debug/net8.0/refint/Viga.Core.dll
+/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.Core/obj/Debug/net8.0/Viga.Core.pdb
+/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.Core/obj/Debug/net8.0/ref/Viga.Core.dll

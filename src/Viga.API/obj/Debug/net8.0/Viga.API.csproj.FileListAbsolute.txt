@@ -1,0 +1,17 @@
+/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.API/bin/Debug/net8.0/Viga.API.deps.json
+/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.API/bin/Debug/net8.0/Viga.API.dll
+/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.API/bin/Debug/net8.0/Viga.API.pdb
+/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.API/bin/Debug/net8.0/Viga.Core.dll
+/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.API/bin/Debug/net8.0/Viga.Engine.dll
+/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.API/bin/Debug/net8.0/Viga.Engine.pdb
+/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.API/bin/Debug/net8.0/Viga.Core.pdb
+/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.API/obj/Debug/net8.0/Viga.API.csproj.AssemblyReference.cache
+/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.API/obj/Debug/net8.0/Viga.API.GeneratedMSBuildEditorConfig.editorconfig
+/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.API/obj/Debug/net8.0/Viga.API.AssemblyInfoInputs.cache
+/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.API/obj/Debug/net8.0/Viga.API.AssemblyInfo.cs
+/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.API/obj/Debug/net8.0/Viga.API.csproj.CoreCompileInputs.cache
+/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.API/obj/Debug/net8.0/Viga.API.csproj.CopyComplete
+/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.API/obj/Debug/net8.0/Viga.API.dll
+/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.API/obj/Debug/net8.0/refint/Viga.API.dll
+/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.API/obj/Debug/net8.0/Viga.API.pdb
+/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.API/obj/Debug/net8.0/ref/Viga.API.dll

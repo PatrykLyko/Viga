@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Viga.Engine/1.0.0": {
+        "dependencies": {
+          "Viga.Core": "1.0.0"
+        },
+        "runtime": {
+          "Viga.Engine.dll": {}
+        }
+      },
+      "Viga.Core/1.0.0": {
+        "runtime": {
+          "Viga.Core.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Viga.Engine/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Viga.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
