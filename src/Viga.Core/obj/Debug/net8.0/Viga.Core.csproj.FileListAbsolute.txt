@@ -9,3 +9,4 @@
 /home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.Core/obj/Debug/net8.0/refint/Viga.Core.dll
 /home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.Core/obj/Debug/net8.0/Viga.Core.pdb
 /home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.Core/obj/Debug/net8.0/ref/Viga.Core.dll
+/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.Core/obj/Debug/net8.0/Viga.Core.sourcelink.json
