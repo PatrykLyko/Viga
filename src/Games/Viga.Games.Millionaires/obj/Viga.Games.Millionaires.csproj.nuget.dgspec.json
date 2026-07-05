@@ -1,0 +1,118 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Games/Viga.Games.Millionaires/Viga.Games.Millionaires.csproj": {}
+  },
+  "projects": {
+    "/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Games/Viga.Games.Millionaires/Viga.Games.Millionaires.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Games/Viga.Games.Millionaires/Viga.Games.Millionaires.csproj",
+        "projectName": "Viga.Games.Millionaires",
+        "projectPath": "/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Games/Viga.Games.Millionaires/Viga.Games.Millionaires.csproj",
+        "packagesPath": "/home/plyko/.nuget/packages/",
+        "outputPath": "/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Games/Viga.Games.Millionaires/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/plyko/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.Core/Viga.Core.csproj": {
+                "projectPath": "/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.Core/Viga.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.128/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.Core/Viga.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.Core/Viga.Core.csproj",
+        "projectName": "Viga.Core",
+        "projectPath": "/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.Core/Viga.Core.csproj",
+        "packagesPath": "/home/plyko/.nuget/packages/",
+        "outputPath": "/home/plyko/Pulpit/ProjektyCS/VigaEngine/src/Viga.Core/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/plyko/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.128/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
